@@ -14,6 +14,9 @@ A preview of what this project looks like when deployed can be viewed on Vercel 
 Flexible-Online-Banking-Web-Application-UI/
 └─Images/                                    #Directory of images used in the application.
 ├    └─ Fake Bank Logo.png
+└─Project-Photos                             # Screenshots of the project deployment on Vercel viewed with different screen sizes for easy reference
+├    ├─ Reference_Image_1.png
+├    └─ Reference_Image_2.png
 ├─ README.md
 ├─ index.html                                # Landing page.
 └─ style.css                                 # Styling for the page.
